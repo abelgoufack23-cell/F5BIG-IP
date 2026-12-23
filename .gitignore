@@ -1,0 +1,12 @@
+*.qcow2
+*.ova
+*.ova.*
+*.ucs
+*.lic
+*license*
+*.key
+*.pem
+.env
+ansible/**/vault*
+bigip/ucs/*
+!bigip/ucs/.gitkeep
